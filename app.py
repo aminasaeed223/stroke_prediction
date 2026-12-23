@@ -381,11 +381,11 @@ st.markdown("""
             <div class='hero-stat-label'>Patients Trained On</div>
         </div>
         <div>
-            <div class='hero-stat-num'>12</div>
+            <div class='hero-stat-num'>10</div>
             <div class='hero-stat-label'>Clinical Features</div>
         </div>
         <div>
-            <div class='hero-stat-num'>~78%</div>
+            <div class='hero-stat-num'>~75%</div>
             <div class='hero-stat-label'>Model Accuracy</div>
         </div>
         <div>
